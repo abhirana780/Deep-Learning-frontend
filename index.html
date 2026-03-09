@@ -1,0 +1,619 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="theme-color" content="#f8fafc" />
+    <title>Deep Learning Explorer — AI Masterclass for Business</title>
+    <link rel="stylesheet" href="css/style.css?v=10" />
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css"
+    />
+  </head>
+  <body>
+    <div id="app">
+      <div class="toast" id="toast"></div>
+
+      <header class="hero">
+        <div class="hero-badge">
+          <div class="dot"></div>
+          MBA AI Masterclass
+        </div>
+        <h1>Build Your <span style="background: linear-gradient(135deg, #0284c7, #4f46e5); -webkit-background-clip: text; -webkit-text-fill-color: transparent; background-clip: text;">AI Brain</span></h1>
+        <p class="hero-sub">
+          The Deep Learning Masterclass for Business Leaders. Learn how AI
+          sees, remembers, and reasons to drive real-world strategic value.
+        </p>
+      </header>
+
+      <div class="container">
+        <div class="progress-section">
+          <div class="progress-header">
+            <span>AI Strategy Mastery</span>
+            <span id="progress-percent">0%</span>
+          </div>
+          <div class="progress-track">
+            <div
+              class="progress-fill"
+              id="progress-bar"
+              style="width: 0%"
+            ></div>
+          </div>
+          <div class="level-dots" id="level-dots">
+            <div class="level-dot active" data-level="1">
+              <span>1</span> Foundations
+            </div>
+            <div class="level-dot" data-level="2"><span>2</span> Vision</div>
+            <div class="level-dot" data-level="3"><span>3</span> Language</div>
+            <div class="level-dot" data-level="4"><span>4</span> Synthesis</div>
+          </div>
+        </div>
+
+        <!-- Level 1: Foundations (Enhanced) -->
+        <section class="level-section active" id="level-1">
+          <div class="level-title-block">
+            <span class="level-tag tag-cyan">Module 1: Foundations</span>
+            <h2>The Strategic AI Brain</h2>
+            <p>
+              Deep Learning isn't just code—it's a system that mimics human
+              neural networks to identify patterns in massive datasets that are
+              invisible to human experts.
+            </p>
+          </div>
+
+          <div
+            class="grid"
+            style="
+              display: grid;
+              grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+              gap: 24px;
+              margin-bottom: 32px;
+            "
+          >
+            <div class="card">
+              <div class="card-header">
+                <div class="card-icon icon-cyan">
+                  <i class="fa-solid fa-graduation-cap"></i>
+                </div>
+                <div>
+                  <div class="card-title">What is it?</div>
+                  <div class="card-subtitle">Simple Concept</div>
+                </div>
+              </div>
+              <p class="text-secondary" style="margin-bottom:20px;">
+                Think of Deep Learning as a <strong>Digital Intern</strong> that
+                never sleeps. It processes millions of historical data points to
+                predict future outcomes without you writing specific rules.
+              </p>
+              <div style="display:flex; flex-direction:column; gap:10px;">
+                <div style="display:flex;align-items:center;gap:10px;padding:10px 14px;background:var(--cyan-dim);border-radius:10px;">
+                  <i class="fa-solid fa-circle-check" style="color:var(--cyan);"></i>
+                  <span style="font-size:13px;color:var(--text-secondary);">Learns from data <strong>without explicit programming</strong></span>
+                </div>
+                <div style="display:flex;align-items:center;gap:10px;padding:10px 14px;background:var(--cyan-dim);border-radius:10px;">
+                  <i class="fa-solid fa-circle-check" style="color:var(--cyan);"></i>
+                  <span style="font-size:13px;color:var(--text-secondary);">Improves automatically <strong>as it sees more examples</strong></span>
+                </div>
+                <div style="display:flex;align-items:center;gap:10px;padding:10px 14px;background:var(--cyan-dim);border-radius:10px;">
+                  <i class="fa-solid fa-circle-check" style="color:var(--cyan);"></i>
+                  <span style="font-size:13px;color:var(--text-secondary);">Finds patterns <strong>invisible to human experts</strong></span>
+                </div>
+              </div>
+            </div>
+
+            <div class="card">
+              <div class="card-header">
+                <div class="card-icon icon-violet">
+                  <i class="fa-solid fa-chart-line"></i>
+                </div>
+                <div>
+                  <div class="card-title">Why use it?</div>
+                  <div class="card-subtitle">Business Value</div>
+                </div>
+              </div>
+              <p class="text-secondary" style="margin-bottom:20px;">
+                It solves problems of <strong>Scale</strong>. While a human
+                analyst reviews 10 cases, Deep Learning analyzes 10
+                million transactions in milliseconds to find fraud, churn, or demand.
+              </p>
+              <div style="display:grid;grid-template-columns:1fr 1fr;gap:12px;">
+                <div style="padding:16px;background:var(--violet-dim);border-radius:12px;text-align:center;">
+                  <div style="font-size:24px;font-weight:800;color:var(--violet);">10M+</div>
+                  <div style="font-size:12px;color:var(--text-dim);">Data points per second</div>
+                </div>
+                <div style="padding:16px;background:var(--emerald-dim);border-radius:12px;text-align:center;">
+                  <div style="font-size:24px;font-weight:800;color:var(--emerald);">95%</div>
+                  <div style="font-size:12px;color:var(--text-dim);">Prediction accuracy</div>
+                </div>
+                <div style="padding:16px;background:var(--amber-dim);border-radius:12px;text-align:center;">
+                  <div style="font-size:24px;font-weight:800;color:var(--amber);">40%</div>
+                  <div style="font-size:12px;color:var(--text-dim);">Avg cost reduction</div>
+                </div>
+                <div style="padding:16px;background:var(--cyan-dim);border-radius:12px;text-align:center;">
+                  <div style="font-size:24px;font-weight:800;color:var(--cyan);">24/7</div>
+                  <div style="font-size:12px;color:var(--text-dim);">Autonomous operation</div>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <div class="info-tip mb-24 mt-24">
+            <i class="fa-solid fa-lightbulb tip-icon"></i>
+            <div>
+              <div id="dl-analogy" class="mb-16">
+                Deep Learning is like a child learning through experience. You
+                don't explain the geometry of a cat; you show 10,000 pictures,
+                and the brain "figures out" the features on its own.
+              </div>
+              <div id="dl-how">
+                <!-- Dynamically populated steps -->
+              </div>
+            </div>
+          </div>
+
+          <div class="level-nav">
+            <button class="btn btn-primary" onclick="appState.nextLevel()">
+              Start Strategy Training <i class="fa-solid fa-arrow-right"></i>
+            </button>
+          </div>
+        </section>
+
+        <!-- Level 2: CNN -->
+        <section class="level-section" id="level-2">
+          <div class="level-title-block">
+            <span class="level-tag tag-emerald">Module 2: Computer Vision</span>
+            <h2>How Machines "See" ROI</h2>
+            <p>
+              Convolutional Neural Networks (CNN) break visual data into
+              hierarchical features—edges, then shapes, then objects—to automate
+              physical-world decisions.
+            </p>
+          </div>
+
+          <div class="info-tip mb-16">
+            <i class="fa-solid fa-eye tip-icon"></i>
+            <div>
+              <strong>Business Context:</strong> Vision AI powers
+              <strong>Quality Control</strong> in manufacturing,
+              <strong>Autonomous Logistics</strong>, and
+              <strong>Medical Diagnostics</strong>. It gives eyes to your
+              business operations.
+            </div>
+          </div>
+
+          <p style="text-align:center; font-size:14px; color:var(--text-dim); margin-bottom:20px;">
+            <i class="fa-solid fa-hand-pointer" style="color:var(--emerald); margin-right:6px;"></i>
+            Click any industry use-case below — the CNN will analyze and trace its thinking step by step.
+          </p>
+
+          <div class="image-grid" id="cnn-images">
+            <div class="img-card" data-img="laptop">
+              <div style="font-size:10px;font-weight:700;text-transform:uppercase;letter-spacing:1px;color:var(--cyan);margin-bottom:8px;">Manufacturing</div>
+              <span class="emoji">💻</span>
+              <div class="label">Product Inventory</div>
+              <div style="font-size:11px;color:var(--text-dim);margin-top:6px;">QC automation</div>
+            </div>
+            <div class="img-card" data-img="shirt">
+              <div style="font-size:10px;font-weight:700;text-transform:uppercase;letter-spacing:1px;color:var(--cyan);margin-bottom:8px;">Retail</div>
+              <span class="emoji">👕</span>
+              <div class="label">Retail Scams</div>
+              <div style="font-size:11px;color:var(--text-dim);margin-top:6px;">Fake detection</div>
+            </div>
+            <div class="img-card" data-img="pizza">
+              <div style="font-size:10px;font-weight:700;text-transform:uppercase;letter-spacing:1px;color:var(--cyan);margin-bottom:8px;">Food & Bev</div>
+              <span class="emoji">🍕</span>
+              <div class="label">Food Quality</div>
+              <div style="font-size:11px;color:var(--text-dim);margin-top:6px;">Kitchen QA</div>
+            </div>
+            <div class="img-card" data-img="phone">
+              <div style="font-size:10px;font-weight:700;text-transform:uppercase;letter-spacing:1px;color:var(--cyan);margin-bottom:8px;">Electronics</div>
+              <span class="emoji">📱</span>
+              <div class="label">Component Scan</div>
+              <div style="font-size:11px;color:var(--text-dim);margin-top:6px;">Defect detection</div>
+            </div>
+            <div class="img-card" data-img="sneaker">
+              <div style="font-size:10px;font-weight:700;text-transform:uppercase;letter-spacing:1px;color:var(--cyan);margin-bottom:8px;">E-Commerce</div>
+              <span class="emoji">👟</span>
+              <div class="label">E-comm Logistics</div>
+              <div style="font-size:11px;color:var(--text-dim);margin-top:6px;">Auth & returns</div>
+            </div>
+            <div class="img-card" data-img="cat">
+              <div style="font-size:10px;font-weight:700;text-transform:uppercase;letter-spacing:1px;color:var(--cyan);margin-bottom:8px;">Security</div>
+              <span class="emoji">🐱</span>
+              <div class="label">Security Anomaly</div>
+              <div style="font-size:11px;color:var(--text-dim);margin-top:6px;">Threat filtering</div>
+            </div>
+          </div>
+
+          <div class="cnn-layout-grid">
+            <div class="cnn-main-col">
+              <div class="nn-canvas-wrap">
+            <h3 style="font-size:17px; font-weight:800; color:var(--text-primary); text-align:center; margin-bottom:8px;">
+              <i class="fa-solid fa-microscope" style="color:var(--cyan); margin-right:8px;"></i>The Hierarchy of Feature Detection
+            </h3>
+            <p style="text-align:center; font-size:13px; color:var(--text-dim); margin-bottom:24px;">
+              The CNN breaks the visual world into layers. Starting from <strong style="color:var(--text-secondary);">Pixels</strong> to <strong style="color:var(--text-secondary);">Structures</strong> and final <strong style="color:var(--text-secondary);">Objects</strong>.
+            </p>
+            <div class="pipeline" id="cnn-pipeline">
+              <div class="pipeline-stage">
+                <div class="stage-box" data-stage="0">
+                  <i
+                    class="fa-solid fa-camera s-icon"
+                    style="color: var(--text-dim)"
+                  ></i>
+                  <div class="s-label">1. Data Capture</div>
+                  <div class="s-detail">Pixels Loaded</div>
+                </div>
+                <div class="pipeline-arrow">
+                  <i class="fa-solid fa-arrow-right"></i>
+                </div>
+              </div>
+              <div class="pipeline-stage">
+                <div class="stage-box" data-stage="1">
+                  <i
+                    class="fa-solid fa-shapes s-icon"
+                    style="color: var(--cyan)"
+                  ></i>
+                  <div class="s-label">2. Edge Scan</div>
+                  <div class="s-detail">Finding Bounds</div>
+                </div>
+                <div class="pipeline-arrow">
+                  <i class="fa-solid fa-arrow-right"></i>
+                </div>
+              </div>
+              <div class="pipeline-stage">
+                <div class="stage-box" data-stage="2">
+                  <i
+                    class="fa-solid fa-layer-group s-icon"
+                    style="color: var(--violet)"
+                  ></i>
+                  <div class="s-label">3. Feature Map</div>
+                  <div class="s-detail">Shapes Found</div>
+                </div>
+                <div class="pipeline-arrow">
+                  <i class="fa-solid fa-arrow-right"></i>
+                </div>
+              </div>
+              <div class="pipeline-stage">
+                <div class="stage-box" data-stage="3">
+                  <i
+                    class="fa-solid fa-object-group s-icon"
+                    style="color: var(--emerald)"
+                  ></i>
+                  <div class="s-label">4. Object Core</div>
+                  <div class="s-detail">Complex Data</div>
+                </div>
+                <div class="pipeline-arrow">
+                  <i class="fa-solid fa-arrow-right"></i>
+                </div>
+              </div>
+              <div class="pipeline-stage">
+                <div class="stage-box" data-stage="4">
+                  <i
+                    class="fa-solid fa-microchip s-icon"
+                    style="color: var(--amber)"
+                  ></i>
+                  <div class="s-label">5. Logic Block</div>
+                  <div class="s-detail">Final Decision</div>
+                </div>
+              </div>
+            </div>
+
+              </div>
+            </div>
+
+            <div class="card mb-24" id="cnn-strategy-card" style="display: none">
+              <div class="card-header">
+                <div class="card-icon icon-emerald">
+                  <i class="fa-solid fa-lightbulb"></i>
+                </div>
+                <div>
+                  <div class="card-title">Strategy Insight</div>
+                  <div class="card-subtitle">The "Why"</div>
+                </div>
+              </div>
+              <p class="text-secondary" id="cnn-business-insight"></p>
+            </div>
+
+            <div class="result-box mb-24" id="cnn-result">
+              <div class="result-emoji" id="res-emoji">💻</div>
+              <div class="result-label" id="res-label">...</div>
+              <div class="confidence-bar-wrap">
+                <div class="confidence-label">
+                  <span>AI Confidence</span>
+                  <span id="res-conf-txt">0%</span>
+                </div>
+                <div class="confidence-track">
+                  <div class="confidence-fill" id="res-conf-bar"></div>
+                </div>
+              </div>
+              <div class="result-desc" id="res-desc">
+                Select an industry use-case above to see the AI in action.
+              </div>
+            </div>
+          </div>
+
+          <div class="cnn-sidebar-col">
+            <div class="sidebar-header mb-16">
+              <span style="font-weight: 700; color: var(--text-primary);"><i class="fa-solid fa-microchip" style="margin-right: 8px; color: var(--cyan)"></i>Live AI Thought Process</span>
+            </div>
+            <!-- Waterfall Deep Stage Explanations -->
+            <div class="stage-details-list" id="stage-details-list" style="display: flex; flex-direction: column; gap: 16px;">
+              <div id="sdp-empty" style="text-align: center; padding: 40px 20px; background: var(--bg-card); border-radius: 12px; border: 1px dashed var(--border-dim); color: var(--text-dim); font-size: 13px;">
+                <i class="fa-solid fa-arrow-left mb-16" style="font-size: 24px; opacity: 0.5;"></i><br>
+                Select an image to trace the AI's logic layer-by-layer.
+              </div>
+            </div>
+          </div>
+        </div>
+
+
+
+          <div class="level-nav">
+            <button class="btn btn-secondary" onclick="appState.prevLevel()">
+              <i class="fa-solid fa-arrow-left"></i> Back
+            </button>
+            <button class="btn btn-emerald" onclick="appState.nextLevel()">
+              Master Language AI <i class="fa-solid fa-arrow-right"></i>
+            </button>
+          </div>
+        </section>
+
+        <!-- Level 3: RNN -->
+        <section class="level-section" id="level-3">
+          <div class="level-title-block">
+            <span class="level-tag tag-violet"
+              >Module 3: Sequential Intelligence</span
+            >
+            <h2>How Computers "Think" in Time</h2>
+            <p>
+              Recurrent Neural Networks (RNN) don't just see data; they remember
+              what happened before to predict what happens next.
+            </p>
+          </div>
+
+          <div class="info-tip violet-tip mb-16">
+            <i class="fa-solid fa-microchip tip-icon"></i>
+            <div>
+              <strong>Business Context:</strong> RNNs power
+              <strong>Demand Forecasting</strong>,
+              <strong>Customer Service Chatbots</strong>, and
+              <strong>Sentiment Analysis</strong>. If the order of data matters,
+              use an RNN.
+            </div>
+          </div>
+
+          <p style="text-align:center; font-size:14px; color:var(--text-dim); margin-bottom:24px;">
+            <i class="fa-solid fa-hand-pointer" style="color:var(--violet); margin-right:6px;"></i>
+            Click a business sequence below — the RNN will predict the next key strategic word.
+          </p>
+
+          <div class="sentence-cards" id="rnn-sentences" style="display: grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); gap: 20px; margin-bottom: 40px;">
+            <div class="sentence-card" data-sent="our company sales are increasing because of">
+              <div style="display:flex; align-items:center; gap:12px; margin-bottom:16px;">
+                <div style="width:44px;height:44px;border-radius:10px;background:var(--violet-dim);display:flex;align-items:center;justify-content:center;flex-shrink:0;">
+                  <i class="fa-solid fa-chart-line" style="color:var(--violet); font-size:18px;"></i>
+                </div>
+                <div>
+                  <div style="font-size:11px;font-weight:700;text-transform:uppercase;letter-spacing:1px;color:var(--violet);">Sales &amp; Revenue</div>
+                  <div style="font-size:13px;color:var(--text-dim);">Growth prediction sequence</div>
+                </div>
+              </div>
+              <div class="sent-text">
+                "Our company sales are increasing because of
+                <span class="sent-blank">___</span>"
+              </div>
+              <div style="margin-top:14px;padding-top:14px;border-top:1px solid var(--border-dim);font-size:12px;color:var(--text-dim);display:flex;align-items:center;gap:6px;">
+                <i class="fa-solid fa-brain" style="color:var(--violet);"></i>
+                The RNN reads each word in sequence and predicts the most likely strategic driver.
+              </div>
+            </div>
+
+            <div class="sentence-card" data-sent="our employees are more productive when they">
+              <div style="display:flex; align-items:center; gap:12px; margin-bottom:16px;">
+                <div style="width:44px;height:44px;border-radius:10px;background:var(--violet-dim);display:flex;align-items:center;justify-content:center;flex-shrink:0;">
+                  <i class="fa-solid fa-people-group" style="color:var(--violet); font-size:18px;"></i>
+                </div>
+                <div>
+                  <div style="font-size:11px;font-weight:700;text-transform:uppercase;letter-spacing:1px;color:var(--violet);">HR &amp; Operations</div>
+                  <div style="font-size:13px;color:var(--text-dim);">Employee behavior sequence</div>
+                </div>
+              </div>
+              <div class="sent-text">
+                "Our employees are more productive when they
+                <span class="sent-blank">___</span>"
+              </div>
+              <div style="margin-top:14px;padding-top:14px;border-top:1px solid var(--border-dim);font-size:12px;color:var(--text-dim);display:flex;align-items:center;gap:6px;">
+                <i class="fa-solid fa-brain" style="color:var(--violet);"></i>
+                RNNs in HR tools detect engagement patterns and flag attrition risk early.
+              </div>
+            </div>
+
+            <div class="sentence-card" data-sent="artificial intelligence is transforming the way we">
+              <div style="display:flex; align-items:center; gap:12px; margin-bottom:16px;">
+                <div style="width:44px;height:44px;border-radius:10px;background:var(--violet-dim);display:flex;align-items:center;justify-content:center;flex-shrink:0;">
+                  <i class="fa-solid fa-microchip" style="color:var(--violet); font-size:18px;"></i>
+                </div>
+                <div>
+                  <div style="font-size:11px;font-weight:700;text-transform:uppercase;letter-spacing:1px;color:var(--violet);">AI Strategy</div>
+                  <div style="font-size:13px;color:var(--text-dim);">Digital transformation sequence</div>
+                </div>
+              </div>
+              <div class="sent-text">
+                "Artificial intelligence is transforming the way we
+                <span class="sent-blank">___</span>"
+              </div>
+              <div style="margin-top:14px;padding-top:14px;border-top:1px solid var(--border-dim);font-size:12px;color:var(--text-dim);display:flex;align-items:center;gap:6px;">
+                <i class="fa-solid fa-brain" style="color:var(--violet);"></i>
+                Chatbots &amp; search engines use this exact mechanism to autocomplete queries.
+              </div>
+            </div>
+          </div>
+
+          <div class="nn-canvas-wrap">
+            <h3 style="font-size:17px; font-weight:800; color:var(--text-primary); text-align:center; margin-bottom:8px;">
+              <i class="fa-solid fa-memory" style="color:var(--violet); margin-right:8px;"></i>The Context Window (Memory)
+            </h3>
+            <p style="text-align:center; font-size:13px; color:var(--text-dim); margin-bottom:24px;">
+              The AI weights previous words. <strong style="color:var(--text-secondary);">High-influence</strong> words drive the next prediction.
+            </p>
+            <div class="memory-chain" id="rnn-memory">
+              <div style="width:100%; padding:48px 24px; text-align:center; background:var(--bg-card2); border-radius:var(--radius-md); border:2px dashed var(--border-dim);">
+                <i class="fa-solid fa-hand-pointer" style="font-size:32px; color:var(--violet); opacity:0.4; margin-bottom:16px; display:block;"></i>
+                <div style="font-size:14px; color:var(--text-dim); font-weight:500;">Select a business sequence above to visualize the memory chain</div>
+              </div>
+            </div>
+          </div>
+
+          <div class="predicted-word-box" id="rnn-result">
+            <div class="text-secondary mb-8">AI's Next Strategic Term</div>
+            <div class="predicted-word" id="rnn-main-word">...</div>
+            <div class="text-dim mt-16" id="rnn-expl"></div>
+            <div class="alt-predictions mt-16" id="rnn-alt-words"></div>
+          </div>
+
+          <div class="level-nav">
+            <button class="btn btn-secondary" onclick="appState.prevLevel()">
+              <i class="fa-solid fa-arrow-left"></i> Back
+            </button>
+            <button class="btn btn-violet" onclick="appState.nextLevel()">
+              Review AI Roadmap <i class="fa-solid fa-arrow-right"></i>
+            </button>
+          </div>
+        </section>
+
+        <!-- Level 4: Summary -->
+        <section class="level-section" id="level-4">
+          <div class="level-title-block">
+            <span class="level-tag tag-amber">Synthesis</span>
+            <h2>Your AI Strategic Roadmap</h2>
+            <p>
+              You have transitioned from a user to an AI Strategist. You now
+              know how AI sees and remembers.
+            </p>
+          </div>
+
+          <div class="cnn-layout-grid" style="margin-top: 24px;">
+            <div class="cnn-main-col">
+              <div class="card mb-32" style="border-left: 4px solid var(--amber)">
+                <div class="card-title">Interactive AI Modules</div>
+                <div class="text-secondary mb-16" style="margin-top: 8px;">Select a module to review its deep strategic capabilities.</div>
+                
+                <div class="module-selector-grid">
+                  <div class="module-card" data-topic="cnn" onclick="appState.loadExplanation('cnn', this)">
+                    <div class="m-icon" style="color: var(--cyan);"><i class="fa-solid fa-eye"></i></div>
+                    <div class="m-content">
+                      <div class="m-title">CNNs (Perception)</div>
+                      <div class="m-desc">Images, video, and physical sensors</div>
+                    </div>
+                  </div>
+                  
+                  <div class="module-card" data-topic="rnn" onclick="appState.loadExplanation('rnn', this)">
+                    <div class="m-icon" style="color: var(--violet);"><i class="fa-solid fa-brain"></i></div>
+                    <div class="m-content">
+                      <div class="m-title">RNNs (Sequence)</div>
+                      <div class="m-desc">Language, sales charts, and logs</div>
+                    </div>
+                  </div>
+                  
+                  <div class="module-card" data-topic="deep_learning" onclick="appState.loadExplanation('deep_learning', this)">
+                    <div class="m-icon" style="color: var(--emerald);"><i class="fa-solid fa-network-wired"></i></div>
+                    <div class="m-content">
+                      <div class="m-title">Deep Learning Central</div>
+                      <div class="m-desc">Finding patterns in massive complexity</div>
+                    </div>
+                  </div>
+                </div>
+              </div>
+
+              <div class="biz-grid">
+                <div class="biz-card">
+                  <div class="biz-icon">⚡</div>
+                  <div class="biz-title">Efficiency ROI</div>
+                  <div class="biz-desc">
+                    Automate tedious manual sorting/checks at 100x human speed.
+                  </div>
+                </div>
+                <div class="biz-card">
+                  <div class="biz-icon">📊</div>
+                  <div class="biz-title">Predictive Alpha</div>
+                  <div class="biz-desc">
+                    Find market trends before your competitors see the charts.
+                  </div>
+                </div>
+                <div class="biz-card">
+                  <div class="biz-icon">🛡️</div>
+                  <div class="biz-title">Risk Mitigation</div>
+                  <div class="biz-desc">
+                    Detect fraudulent sequences and anomalies in real-time.
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            <!-- Slidebar Explanation Panel -->
+            <div class="cnn-sidebar-col">
+              <div class="sidebar-header">
+                <i class="fa-solid fa-book-open"></i>
+                Strategic Review Module
+              </div>
+              <div class="stage-detail-panel visible" id="module-explanation-panel">
+                <!-- Empty State -->
+                <div id="module-empty-state" style="text-align: center; padding: 48px 20px; color: var(--text-dim);">
+                  <i class="fa-solid fa-arrow-left" style="font-size: 32px; opacity: 0.3; margin-bottom: 20px; display: block;"></i>
+                  <div style="font-size: 13px; line-height: 1.6; font-weight: 500;">
+                    Select an interactive module on the left to review its strategic business capabilities.
+                  </div>
+                </div>
+
+                <!-- Dynamic Content Container -->
+                <div id="module-content" style="display: none;">
+                  <div class="sdp-header">
+                    <span id="mod-simple-name">...</span>
+                    <h4 id="mod-title">...</h4>
+                  </div>
+                  
+                  <div class="mod-analogy-box">
+                    <i class="fa-solid fa-lightbulb"></i>
+                    <span id="mod-analogy" class="mod-analogy-text">...</span>
+                  </div>
+
+                  <div class="mod-section-title">
+                    <i class="fa-solid fa-list-check"></i>
+                    Strategic Workflow
+                  </div>
+                  <ul id="mod-steps" class="mod-step-list">
+                  </ul>
+
+                  <div class="mod-section-title">
+                    <i class="fa-solid fa-briefcase"></i>
+                    Executive Use-Cases
+                  </div>
+                  <div id="mod-uses" class="mod-use-grid">
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <div class="level-nav">
+            <button class="btn btn-secondary" onclick="appState.prevLevel()">
+              <i class="fa-solid fa-arrow-left"></i> Back
+            </button>
+            <button class="btn btn-amber" onclick="location.reload()">
+              Refresh AI Strategic Brain
+              <i class="fa-solid fa-rotate-right"></i>
+            </button>
+          </div>
+        </section>
+      </div>
+
+      <footer>
+        <p>Deep Learning Explorer &copy; 2026</p>
+      </footer>
+    </div>
+
+    <script src="js/main.js"></script>
+  </body>
+</html>
