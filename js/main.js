@@ -1,4 +1,6 @@
-const API_URL = ""; // use relative so it hits the flask root
+const API_URL = location.hostname === "localhost" || location.hostname === "127.0.0.1" 
+  ? "" 
+  : "https://deep-learning-backend-ibbq.onrender.com"; // Deployed Render backend link
 const emojis = {
   laptop: '💻', shirt: '👕', pizza: '🍕', phone: '📱', 
   sneaker: '👟', cat: '🐱', dog: '🐶', circle: '🟢', square: '🟦', triangle: '🔺'
